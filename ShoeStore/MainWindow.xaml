@@ -34,8 +34,8 @@
             </StackPanel>
             <StackPanel x:Name="AdminPanel" Orientation="Horizontal" Visibility="Collapsed">
                 <Button Content="Добавить товар" Padding="12,6" Margin="3" Background="#00FA9A" Click="AddProduct_Click"/>
-                <Button Content="Редактировать" Padding="12,6" Margin="3" Click="EditProduct_Click"/>
-                <Button Content="Удалить" Padding="12,6" Margin="3" Background="#F5B7B1" Click="DeleteProduct_Click"/>
+                <Button Content="Редактировать" Padding="12,6" Margin="3" Background="#00FA9A" Click="EditProduct_Click"/>
+                <Button Content="Удалить" Padding="12,6" Margin="3" Background="#00FA9A" Click="DeleteProduct_Click"/>
             </StackPanel>
             <Button x:Name="OrdersButton" Content="Заказы" Padding="14,6" Margin="8,0,0,0" Background="#00FA9A" Visibility="Collapsed" Click="Orders_Click"/>
         </StackPanel>
