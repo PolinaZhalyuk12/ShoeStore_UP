@@ -104,5 +104,10 @@ namespace ShoeStore
             Core.Context.SaveChanges();
             LoadOrders();
         }
+
+        private void OrdersList_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+
+        }
     }
 }

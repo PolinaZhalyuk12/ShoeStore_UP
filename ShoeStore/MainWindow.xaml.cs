@@ -111,7 +111,7 @@ namespace ShoeStore
             else result = result.OrderBy(x => x.Article).ToList();
 
             ProductsList.ItemsSource = result;
-            DetailsText.Text = "Выберите товар, чтобы увидеть подробную информацию.";
+            
         }
 
         private static bool Contains(string source, string value)
@@ -150,8 +150,7 @@ namespace ShoeStore
         {
             ProductRow p = SelectedProduct;
             if (p == null) return;
-            DetailsText.Text = p.Name + " | Артикул: " + p.Article + " | " + p.Description +
-                " | Размерный ряд: " + p.SizeRange + " | Остаток: " + p.Stock + " " + p.Unit;
+            
         }
 
         private void AddProduct_Click(object sender, RoutedEventArgs e) { OpenProductForm(null); }

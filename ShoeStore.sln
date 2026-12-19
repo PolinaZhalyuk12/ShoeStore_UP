@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37930.15 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShoeStore", "ShoeStore\ShoeStore.csproj", "{F7D0F96F-0743-416B-AF2F-FF69FE94099F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WSUniversalLib2", "WSUniversalLib2\WSUniversalLib2.csproj", "{8ADCA2E1-201B-420B-BF3A-F513B7495CAC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{F7D0F96F-0743-416B-AF2F-FF69FE94099F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F7D0F96F-0743-416B-AF2F-FF69FE94099F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F7D0F96F-0743-416B-AF2F-FF69FE94099F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8ADCA2E1-201B-420B-BF3A-F513B7495CAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8ADCA2E1-201B-420B-BF3A-F513B7495CAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8ADCA2E1-201B-420B-BF3A-F513B7495CAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8ADCA2E1-201B-420B-BF3A-F513B7495CAC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -21,7 +21,7 @@
                  HorizontalContentAlignment="Stretch"
                  SelectionMode="Single" MouseDoubleClick="OrdersList_MouseDoubleClick"
                  ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                 ScrollViewer.VerticalScrollBarVisibility="Auto" av:ItemsSource="{av:SampleData ItemCount=5}">
+                 ScrollViewer.VerticalScrollBarVisibility="Auto" av:ItemsSource="{av:SampleData ItemCount=5}" SelectionChanged="OrdersList_SelectionChanged">
             <ListBox.ItemsPanel>
                 <ItemsPanelTemplate>
                     <StackPanel Orientation="Vertical"/>
