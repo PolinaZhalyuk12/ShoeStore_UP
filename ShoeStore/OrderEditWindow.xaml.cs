@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
-using ShoeStore.Data;
+
 using ShoeStore.Models;
 
 namespace ShoeStore
@@ -133,7 +133,11 @@ namespace ShoeStore
                 Core.Context.SaveChanges();
 
                 var oldItems = Core.Context.OrderItems.Where(x => x.OrderId == order.OrderId).ToList();
-                Core.Context.OrderItems.RemoveRange(oldItems);
+                foreach (var oldItem in oldItems)
+                {
+                    Core.Context.OrderItems.Remove(oldItem);
+                }
+                ;
                 foreach (var row in productRows)
                 {
                     Core.Context.OrderItems.Add(new OrderItems

@@ -3,7 +3,6 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Windows;
 using System.Windows.Input;
-using ShoeStore.Data;
 using ShoeStore.Models;
 
 namespace ShoeStore

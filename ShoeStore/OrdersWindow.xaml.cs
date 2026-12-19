@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
-using ShoeStore.Data;
+
 using ShoeStore.Models;
 
 namespace ShoeStore
@@ -95,7 +95,10 @@ namespace ShoeStore
                 MessageBoxButton.YesNo, MessageBoxImage.Question) != MessageBoxResult.Yes) return;
             int id = SelectedOrder.OrderId;
             var items = Core.Context.OrderItems.Where(x => x.OrderId == id).ToList();
-            Core.Context.OrderItems.RemoveRange(items);
+            foreach (var item in items)
+            {
+                Core.Context.OrderItems.Remove(item);
+            }
             var order = Core.Context.Orders.FirstOrDefault(x => x.OrderId == id);
             if (order != null) Core.Context.Orders.Remove(order);
             Core.Context.SaveChanges();

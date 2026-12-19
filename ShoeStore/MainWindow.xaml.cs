@@ -5,7 +5,6 @@ using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media.Imaging;
-using ShoeStore.Data;
 using ShoeStore.Models;
 
 namespace ShoeStore
@@ -189,7 +188,10 @@ namespace ShoeStore
                 MessageBoxButton.YesNo, MessageBoxImage.Question) != MessageBoxResult.Yes) return;
 
             var sizes = Core.Context.ProductSizes.Where(x => x.ProductId == selected.ProductId).ToList();
-            Core.Context.ProductSizes.RemoveRange(sizes);
+            foreach (var size in sizes)
+            {
+                Core.Context.ProductSizes.Remove(size);
+            }
             var product = Core.Context.Products.FirstOrDefault(x => x.ProductId == selected.ProductId);
             if (product != null) Core.Context.Products.Remove(product);
             Core.Context.SaveChanges();

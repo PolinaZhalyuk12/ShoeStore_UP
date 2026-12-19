@@ -6,7 +6,6 @@ using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
 using System.Windows;
-using ShoeStore.Data;
 using ShoeStore.Models;
 
 namespace ShoeStore
@@ -167,7 +166,10 @@ namespace ShoeStore
 
                 Core.Context.SaveChanges();
                 var oldSizes = Core.Context.ProductSizes.Where(x => x.ProductId == product.ProductId).ToList();
-                Core.Context.ProductSizes.RemoveRange(oldSizes);
+                foreach (var oldSize in oldSizes)
+                {
+                    Core.Context.ProductSizes.Remove(oldSize);
+                }
                 foreach (var size in sizes)
                 {
                     Core.Context.ProductSizes.Add(new ProductSizes
