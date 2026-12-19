@@ -40,7 +40,7 @@
             <Button x:Name="OrdersButton" Content="Заказы" Padding="14,6" Margin="8,0,0,0" Background="#00FA9A" Visibility="Collapsed" Click="Orders_Click"/>
         </StackPanel>
         <Border DockPanel.Dock="Bottom" BorderThickness="0,1,0,0" BorderBrush="#DDDDDD" Padding="12">
-            <TextBlock x:Name="DetailsText" Text="Выберите карточку товара, чтобы увидеть подробную информацию." TextWrapping="Wrap"/>
+
         </Border>
         <ListBox x:Name="ProductsList" Margin="8,0,8,8" BorderThickness="0" Background="White"
                  HorizontalContentAlignment="Stretch"
